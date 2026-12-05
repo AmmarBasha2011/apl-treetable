@@ -1,0 +1,20 @@
+{
+  "name": "treetable",
+  "package": "treetable",
+  "version": "1.0.0",
+  "title": "مكتبة treetable — مكتبة treetable للغة APL للغة APL",
+  "description": "مكتبة treetable للغة APL. كلمات عربية للغة APL تلف حزمة treetable.",
+  "entry": "treetable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "treetable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "treetable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-treetable"
+}
